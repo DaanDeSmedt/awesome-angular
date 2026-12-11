@@ -337,6 +337,7 @@ A curated list of amazingly Angular 2+ components, libraries, resources and shin
 - [angular-simditor](https://github.com/ghostboyzone/angular-simditor) - Angular Editor for Simditor.
 - [Markstream](https://github.com/Simon-He95/markstream-vue) - Streaming Markdown renderer for Angular AI chat UIs, with support for incomplete Markdown, Mermaid, KaTeX, streaming code blocks, SSR, and safe HTML.
 - [@render-policy/angular](https://github.com/shteynu/render-policy/tree/main/packages/angular) - Renders AI-generated Markdown/HTML without `[innerHTML]`: sanitizes into a DOM fragment, loads remote images only from allowed hosts, and blocks unsafe link schemes.
+- [@bloklabs/angular](https://github.com/JackUait/blok/tree/main/packages/angular) - Standalone Angular components for Blok, a headless, block-based rich text editor in the style of Notion. Saves content as JSON blocks, with live collaboration built in.
 
 ###### Map
 - [angular2-google-maps](https://github.com/SebastianM/angular2-google-maps) - Angular 2+ Google Maps Components.
