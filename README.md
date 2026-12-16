@@ -270,6 +270,7 @@ A curated list of amazingly Angular 2+ components, libraries, resources and shin
 - [angular2-datagrid](https://github.com/jmvtrinidad/angular2-datagrid) - Datagrid for angular 2.
 - [NG2TableView](https://github.com/dennis-b/NG2TableView) - ng2 table-view with angular material
 - [ngx-super-table](https://github.com/andyperlitch/ngx-super-table) - A feature-rich table component built with angular.
+- [AdaptTable](https://github.com/orwa-mahmoud/adapttable) - TypeScript data table for Angular with adapters for Angular Material, NG-ZORRO, Taiga UI, ng-bootstrap and more. Grouping, pivot, virtualization, editing and export.
 
 ###### Tree
 - [angular2-tree-component](https://github.com/500tech/angular2-tree-component) - A simple yet powerful tree component for Angular2.
