@@ -425,3 +425,4 @@ A curated list of amazingly Angular 2+ components, libraries, resources and shin
 - [ng-ssr-caching](https://www.npmjs.com/package/ng-ssr-caching) - Cache for server-side rendered pages in Angular SSR.
 - [ngx-json-render](https://github.com/shteynu/ngx-json-render) - Angular renderer for json-render: streams AI-generated JSON specs into real Angular components with signals, plus a ready Angular Material catalog.
 - [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer) - PDF viewer component for Angular 16 to 22, built on Mozilla PDF.js, with annotations, form filling, search and read-aloud.
+- [angular-plandalf](https://github.com/plandalf/angular-plandalf) - Buy button, embedded checkout and deadline timer components for Angular 21 and 22, with payments through your own Stripe account.
