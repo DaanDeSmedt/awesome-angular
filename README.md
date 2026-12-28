@@ -92,7 +92,7 @@ A curated list of amazingly Angular 2+ components, libraries, resources and shin
 - [Utilities](#utilities)
 	- [Pipes](#pipes)
 	- [File upload](#file-upload)
-	- [Authentication / authorization](#Authentication--authorization)
+	- [Authentication / authorization](#authentication--authorization)
 - [Other Libraries](#other-libraries)
 <br/>
 <br/>
