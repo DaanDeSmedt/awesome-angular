@@ -120,6 +120,7 @@ A curated list of amazingly Angular 2+ components, libraries, resources and shin
 - [angular2-boilerplate](https://github.com/voxmachina/angular2-boilerplate) - An Angular 2+ boilerplate on steroids that achieves 100 top score on Google Page Speed.
 - [angular2-seed](https://github.com/angular/angular2-seed) - A simple starter project demonstrating the basic concepts of Angular 2.
 - [@ng-seed/universal](https://github.com/ng-seed/universal) - A seed project for Angular Universal apps following the common patterns and best practices in file and application organization.
+- [create-ecommerce-app](https://github.com/graycoreio/create-ecommerce-app) - Angular ecommerce storefront starter generated from Daffodil. Runs on demo data, and connects to Magento or Shopify.
 
 <br/>
 <br/>
